@@ -1,0 +1,250 @@
+/*
+ * Commonry Design Language — Playful
+ *
+ * This file layers Commonry's identity on top of the neutral tokens supplied
+ * by Blueprint Base (`tokens.css`). Base tokens are overridden here rather
+ * than edited at the source, so the engineering foundation stays generic and
+ * the blueprint owns its own visual voice.
+ *
+ * Every subsystem the Playful language defines is decided here: typography,
+ * motion, corners, borders, shadow, spacing, and color.
+ */
+
+@theme {
+  /* ---- Color -------------------------------------------------------- */
+  /* Ink and paper. Warm, never clinical. */
+  --color-ink: #241c31;
+  --color-ink-soft: #5a5069;
+  --color-ink-faint: #8a819a;
+  --color-paper: #fff7ef;
+  --color-paper-deep: #fbeade;
+  --color-surface: #ffffff;
+
+  /* Commonry's five interest colors. Each topic owns one, so color carries
+     meaning across cards, chips, and illustration instead of decorating. */
+  --color-grape: #6b4bf5;
+  --color-grape-deep: #4b2fd1;
+  --color-grape-wash: #efeaff;
+  --color-tangerine: #ff7a45;
+  --color-tangerine-wash: #ffeae1;
+  --color-lagoon: #12b5a5;
+  --color-lagoon-wash: #ddf5f2;
+  --color-sunbeam: #ffc53d;
+  --color-sunbeam-wash: #fff3d6;
+  --color-blush: #ff5c93;
+  --color-blush-wash: #ffe6ee;
+
+  /* The text color that reaches AA on top of each accent at full strength.
+     Four of the five accents are light enough that ink wins; only grape is
+     dark enough to take white. Selected states read these rather than
+     assuming white, which would fail on sunbeam and lagoon. */
+  --color-grape-on: #ffffff;
+  --color-tangerine-on: #241c31;
+  --color-lagoon-on: #241c31;
+  --color-sunbeam-on: #241c31;
+  --color-blush-on: #241c31;
+
+  /* Darkened accents for accent-colored *text* on paper or white. The full
+     strength accents are tuned for fills; four of the five would fail AA as
+     small text, so every accent gets a text-safe partner rather than the
+     interface quietly using an unreadable one. */
+  --color-grape-ink: #5837e4;
+  --color-tangerine-ink: #b8480f;
+  --color-lagoon-ink: #0a7a6e;
+  --color-sunbeam-ink: #8a5b00;
+  --color-blush-ink: #c21d57;
+
+  /* Hairlines. Playful prefers soft tints over structural rules. */
+  --color-edge: #ebe0d6;
+  --color-edge-strong: #ded0c3;
+
+  /* ---- Typography ---------------------------------------------------- */
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+
+  /* ---- Corners ------------------------------------------------------- */
+  /* Generous and consistent: the rounding is the voice. */
+  --radius-sm: 0.625rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+  --radius-2xl: 2.75rem;
+  --radius-pill: 999px;
+
+  /* ---- Shadow -------------------------------------------------------- */
+  /* Tinted, soft, and low. Elements feel lifted and touchable, never heavy. */
+  --shadow-lift: 0 1px 2px rgba(36, 28, 49, 0.04),
+    0 10px 24px -12px rgba(107, 75, 245, 0.24);
+  --shadow-lift-hover: 0 2px 4px rgba(36, 28, 49, 0.05),
+    0 20px 38px -16px rgba(107, 75, 245, 0.34);
+
+  /* ---- Motion -------------------------------------------------------- */
+  /* Light, quick, and springy. Delight comes from small frequent moments. */
+  --duration-instant: 90ms;
+  --duration-fast: 160ms;
+  --duration-normal: 240ms;
+  --duration-slow: 420ms;
+
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-soft: cubic-bezier(0.22, 0.68, 0.24, 1);
+  --ease-standard: cubic-bezier(0.22, 0.68, 0.24, 1);
+
+  /* ---- Layout -------------------------------------------------------- */
+  --container-width: 78rem;
+}
+
+/*
+ * `@theme` variables are emitted inside Tailwind's `theme` cascade layer,
+ * while Blueprint Base's `tokens.css` declares its defaults unlayered — which
+ * would win. The tokens Commonry deliberately overrides are therefore
+ * re-declared here, unlayered and after that import, so the blueprint's
+ * Corner, Motion, and Layout languages actually apply.
+ */
+:root {
+  --radius-sm: 0.625rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+
+  --container-width: 78rem;
+
+  --duration-instant: 90ms;
+  --duration-fast: 160ms;
+  --duration-normal: 240ms;
+  --duration-slow: 420ms;
+
+  --ease-standard: cubic-bezier(0.22, 0.68, 0.24, 1);
+  --ease-out: cubic-bezier(0.22, 0.68, 0.24, 1);
+
+  /* Topic color roles. A component sets these three variables once (from the
+     topic's accent) and every nested surface — chip, card, illustration,
+     accent rule — reads from them instead of branching on the topic name. */
+  --topic: var(--color-grape);
+  --topic-wash: var(--color-grape-wash);
+  --topic-on: var(--color-grape-on);
+  --topic-text: var(--color-grape-ink);
+
+  /* Header height, shared by the floating navigation and the scroll offset
+     applied to anchor targets beneath it. */
+  --header-height: 4.5rem;
+}
+
+/* ---- Base element styling ------------------------------------------- */
+
+html {
+  scroll-padding-top: calc(var(--header-height) + 1.5rem);
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-synthesis-weight: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--color-sunbeam);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-grape);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
+
+/* ---- Motion Language ------------------------------------------------- */
+
+/*
+ * Reveal is a Blueprint Base mechanism that only reports its state. Commonry
+ * supplies the movement: a short lift with a gentle spring, matching the
+ * bounce of the interaction states elsewhere in the interface.
+ */
+[data-reveal] {
+  transition:
+    opacity var(--duration-slow) var(--ease-soft),
+    transform var(--duration-slow) var(--ease-spring);
+}
+
+[data-reveal][data-state="hidden"] {
+  opacity: 0;
+  transform: translateY(1.25rem);
+}
+
+[data-reveal][data-state="visible"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered children within a revealed group. */
+[data-reveal] [data-reveal-child] {
+  transition:
+    opacity var(--duration-slow) var(--ease-soft),
+    transform var(--duration-slow) var(--ease-spring);
+  transition-delay: calc(var(--reveal-index, 0) * 70ms);
+}
+
+[data-reveal][data-state="hidden"] [data-reveal-child] {
+  opacity: 0;
+  transform: translateY(0.75rem);
+}
+
+/* The brand mark's small greeting when the logo is hovered. */
+@keyframes commonry-wiggle {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  30% {
+    transform: rotate(-7deg);
+  }
+  65% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes commonry-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+/* Results arriving after a selection: a short spring up into place. */
+@keyframes commonry-pop {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/*
+ * Ambient motion is decorative by definition, so it is opt-in per element and
+ * removed entirely under reduced-motion (globals.css also neutralizes
+ * durations, but removing the animation avoids a stalled mid-keyframe pose).
+ */
+@media (prefers-reduced-motion: no-preference) {
+  [data-drift] {
+    animation: commonry-drift 7s var(--ease-soft) infinite;
+    animation-delay: var(--drift-delay, 0s);
+  }
+}
+
+/* ---- Decorative texture --------------------------------------------- */
+
+/* A soft paper speckle used behind large sections. Pure CSS, no asset. */
+.commonry-speckle {
+  background-image: radial-gradient(
+      circle at 1px 1px,
+      rgba(36, 28, 49, 0.07) 1px,
+      transparent 0
+    );
+  background-size: 22px 22px;
+}

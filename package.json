@@ -1,7 +1,19 @@
 {
-  "name": "blueprint-base",
-  "version": "0.1.0",
+  "name": "blueprint-community-playful",
+  "version": "1.0.0",
   "private": true,
+  "description": "HubZero Focused Blueprint — Community architecture in the Playful design language, demonstrated through Commonry, a fictional member-run community directory.",
+  "keywords": [
+    "hubzero",
+    "hubzero-blueprint",
+    "community",
+    "playful",
+    "nextjs",
+    "tailwindcss",
+    "typescript"
+  ],
+  "author": "HubZero (https://hubzero.in)",
+  "homepage": "https://hubzero.in",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

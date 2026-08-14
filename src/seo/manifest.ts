@@ -9,14 +9,12 @@ export default function manifest(): MetadataRoute.Manifest {
     description: site.description,
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
+    background_color: site.backgroundColor,
     theme_color: site.themeColor,
-    icons: [
-      {
-        src: site.icon,
-        sizes: "any",
-        type: "image/x-icon",
-      },
-    ],
+    icons: site.icons.map(({ src, sizes, type }) => ({
+      src,
+      sizes,
+      type,
+    })),
   };
 }

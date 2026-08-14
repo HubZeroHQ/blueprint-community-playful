@@ -8,14 +8,22 @@ interface CreateMetadataOptions {
   image?: string;
   canonical?: string;
   keywords?: string[];
+  /**
+   * Pages that should stay out of the index — search result states and other
+   * routes with no standalone search intent. A noindex page also drops its
+   * canonical, since declaring a canonical for a page you are asking search
+   * engines to ignore sends contradictory signals.
+   */
+  noIndex?: boolean;
 }
 
 export function createMetadata({
   title,
   description,
-  image = "/og.png",
+  image = seoDefaults.image,
   canonical,
   keywords = [],
+  noIndex = false,
 }: CreateMetadataOptions = {}): Metadata {
   const pageTitle = title
     ? `${title} | ${seoDefaults.siteName}`
@@ -29,15 +37,26 @@ export function createMetadata({
     : seoDefaults.url;
 
   return {
-    title: pageTitle,
+    /*
+     * Absolute, because `createMetadata` has already composed the site name
+     * into the title. Leaving it as a plain string would let the root
+     * metadata's `%s | Commonry` template append it a second time.
+     */
+    title: { absolute: pageTitle },
 
     description: pageDescription,
 
     keywords,
 
-    alternates: {
-      canonical: url,
-    },
+    robots: noIndex
+      ? { index: false, follow: true }
+      : seoDefaults.robots,
+
+    alternates: noIndex
+      ? undefined
+      : {
+          canonical: url,
+        },
 
     openGraph: {
       type: seoDefaults.type,

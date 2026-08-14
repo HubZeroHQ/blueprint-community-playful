@@ -1,5 +1,11 @@
 @import "tailwindcss";
 @import "../styles/tokens.css";
+/*
+ * Commonry's Design Language. It overrides the neutral defaults that
+ * `tokens.css` supplies — radius scale, motion timing, focus ring — so it is
+ * imported after them.
+ */
+@import "../styles/theme.css";
 
 *,
 *::before,
@@ -19,10 +25,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
-}
+/* The focus ring is a Design Language decision and lives in `theme.css`. */
 
 @media (prefers-reduced-motion: reduce) {
   *,
