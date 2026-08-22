@@ -13,7 +13,7 @@ export interface UseInViewOptions {
 /**
  * SSR-safe, IntersectionObserver-based viewport detection. `inView` starts
  * false on both server and first client render (no observer runs during
- * render), so there is no hydration mismatch — it only flips after mount.
+ * render), so there is no hydration mismatch - it only flips after mount.
  */
 export function useInView<T extends Element>({
   root = null,

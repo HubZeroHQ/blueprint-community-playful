@@ -644,11 +644,11 @@ engineering_highlights:
   - fail-fast content relationship resolution
   - semantic topic color roles through CSS variables
   - Server Component default with isolated client islands
-  - SSR-safe reveal and reduced-motion hooks
+  - progressively enhanced server-rendered reveal markers
   - intrinsic image dimension registry
 related_projects:
-  - HubZero Blueprint Core 1.6.0
-  - HubZero Blueprint Base
+  - HubZero Blueprint Core 2.1.0
+  - HubZero Blueprint Base 2.1.1
 keywords:
   - HubZero
   - Commonry

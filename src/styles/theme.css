@@ -1,5 +1,5 @@
 /*
- * Commonry Design Language — Playful
+ * Commonry Design Language - Playful
  *
  * This file layers Commonry's identity on top of the neutral tokens supplied
  * by Blueprint Base (`tokens.css`). Base tokens are overridden here rather
@@ -95,7 +95,7 @@
 
 /*
  * `@theme` variables are emitted inside Tailwind's `theme` cascade layer,
- * while Blueprint Base's `tokens.css` declares its defaults unlayered — which
+ * while Blueprint Base's `tokens.css` declares its defaults unlayered - which
  * would win. The tokens Commonry deliberately overrides are therefore
  * re-declared here, unlayered and after that import, so the blueprint's
  * Corner, Motion, and Layout languages actually apply.
@@ -116,8 +116,8 @@
   --ease-out: cubic-bezier(0.22, 0.68, 0.24, 1);
 
   /* Topic color roles. A component sets these three variables once (from the
-     topic's accent) and every nested surface — chip, card, illustration,
-     accent rule — reads from them instead of branching on the topic name. */
+     topic's accent) and every nested surface - chip, card, illustration,
+     accent rule - reads from them instead of branching on the topic name. */
   --topic: var(--color-grape);
   --topic-wash: var(--color-grape-wash);
   --topic-on: var(--color-grape-on);
@@ -160,33 +160,17 @@ body {
  * supplies the movement: a short lift with a gentle spring, matching the
  * bounce of the interaction states elsewhere in the interface.
  */
-[data-reveal] {
-  transition:
-    opacity var(--duration-slow) var(--ease-soft),
-    transform var(--duration-slow) var(--ease-spring);
+@keyframes commonry-reveal {
+  from { opacity: 0; transform: translateY(1.25rem); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
-[data-reveal][data-state="hidden"] {
-  opacity: 0;
-  transform: translateY(1.25rem);
-}
-
-[data-reveal][data-state="visible"] {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Staggered children within a revealed group. */
-[data-reveal] [data-reveal-child] {
-  transition:
-    opacity var(--duration-slow) var(--ease-soft),
-    transform var(--duration-slow) var(--ease-spring);
-  transition-delay: calc(var(--reveal-index, 0) * 70ms);
-}
-
-[data-reveal][data-state="hidden"] [data-reveal-child] {
-  opacity: 0;
-  transform: translateY(0.75rem);
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal] {
+    animation: commonry-reveal var(--duration-slow) var(--ease-spring) both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 55%;
+  }
 }
 
 /* The brand mark's small greeting when the logo is hovered. */

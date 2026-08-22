@@ -1,7 +1,7 @@
 import { site } from "@/config/site";
 
 export const seoDefaults = {
-  title: `${site.name} — ${site.tagline}`,
+  title: `${site.name} - ${site.tagline}`,
 
   description: site.description,
 
@@ -11,7 +11,7 @@ export const seoDefaults = {
 
   image: site.ogImage,
 
-  locale: "en_US",
+  locale: site.ogLocale,
 
   type: "website",
 

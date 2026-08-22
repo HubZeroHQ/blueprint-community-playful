@@ -38,7 +38,7 @@ interface CommunityPageProps {
 /*
  * The directory is a fixed snapshot, so every valid address is known at build
  * time. Closing dynamic params means an unknown slug is answered with a real
- * 404 status by the server, rather than being rendered on demand and cached —
+ * 404 status by the server, rather than being rendered on demand and cached -
  * which serves the not-found page under a misleading 200.
  */
 export const dynamicParams = false;

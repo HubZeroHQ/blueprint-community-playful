@@ -1,6 +1,8 @@
-# Commonry — HubZero Community Blueprint
+# Commonry - HubZero Community Blueprint
 
 A HubZero Focused Blueprint pairing the **Community** architecture with the **Playful** design language.
+
+Release 1.1.0 targets **Blueprint Core 2.1.0** and the **Blueprint Base 2.1.1** contract.
 
 It is demonstrated through **Commonry**, a member-driven directory where local interest groups publish who they are, when they meet, and what happens when you show up.
 
@@ -14,12 +16,12 @@ It is demonstrated through **Commonry**, a member-driven directory where local i
 
 A complete community experience, not a marketing page with a directory bolted on:
 
-- **Discovery** — a full community directory, filterable by interest, with each topic view as its own shareable, indexable URL.
-- **A signature interaction** — *Common Ground*, on the home page: pick up to three interests and the directory narrows to the groups that share them, ranked by overlap.
-- **Participation** — a calendar grouped by month, event detail pages with capacity, cost, access, and what to bring, plus event history.
-- **Conversation** — readable discussion threads with replies, participants, and cross-links back into the communities they belong to.
-- **Identity** — member profiles connecting people to the communities they organize, the gatherings they host, and the threads they started.
-- **Support** — organizer resources, community guidelines, contact routes, and legal pages.
+- **Discovery** - a full community directory, filterable by interest, with each topic view as its own shareable, indexable URL.
+- **A signature interaction** - *Common Ground*, on the home page: pick up to three interests and the directory narrows to the groups that share them, ranked by overlap.
+- **Participation** - a calendar grouped by month, event detail pages with capacity, cost, access, and what to bring, plus event history.
+- **Conversation** - readable discussion threads with replies, participants, and cross-links back into the communities they belong to.
+- **Identity** - member profiles connecting people to the communities they organize, the gatherings they host, and the threads they started.
+- **Support** - organizer resources, community guidelines, contact routes, and legal pages.
 
 | Events | Community detail |
 | --- | --- |
@@ -61,9 +63,9 @@ src/
     ui/         Button, Card, Chip, Avatar, EmptyState, Skeleton, DemoAction
   config/       Site identity, navigation, metadata, environment
   content/      The entire fictional content universe (see below)
-  hooks/        Blueprint Base hooks (useInView, useReducedMotion)
+  hooks/        Blueprint Base hooks (dismissible surfaces, scroll state, viewport preferences)
   seo/          Metadata factory, defaults, robots, sitemap, JSON-LD schema
-  styles/       tokens.css (Blueprint Base) and theme.css (Commonry's design language)
+  styles/       Base infrastructure tokens and Commonry's Playful design language
   utils/        cn, navigation, accent roles, date formatting
 ```
 
@@ -118,7 +120,7 @@ This blueprint has no backend, and it never pretends otherwise.
 - **Contact** offers `mailto:` addresses instead of a form that would discard what it collected.
 - **Figures** are part of a fixed directory snapshot dated `2026-08-14` (`directorySnapshot` in `src/content/index.ts`). "Recent" and "upcoming" labels are measured against that date rather than the clock, so what a visitor reads is stable and identical on the server and in the browser.
 
-See `.hubzero/principles.md` — *Honest Demonstration Over Simulated Functionality*.
+See `.hubzero/principles.md` - *Honest Demonstration Over Simulated Functionality*.
 
 ---
 
@@ -132,7 +134,7 @@ All content lives in `src/content/` and is intended to be replaced.
 
 ## HubZero Blueprint
 
-This repository is a **HubZero Blueprint** — a production-ready foundation, not a finished client website. The business it depicts does not exist.
+This repository is a **HubZero Blueprint** - a production-ready foundation, not a finished client website. The business it depicts does not exist.
 
 Canonical engineering, architecture, SEO, and design guidance lives in [`.hubzero/`](./.hubzero) and is managed by the HubZero Blueprint CLI. Do not edit it by hand.
 

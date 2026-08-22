@@ -1,6 +1,6 @@
 import type { Resource } from "./types";
 
-/** Organizer resources — the practical material Commonry publishes for the people running groups. */
+/** Organizer resources - the practical material Commonry publishes for the people running groups. */
 export const resources: Resource[] = [
   {
     slug: "starting-a-community",
@@ -30,7 +30,7 @@ export const resources: Resource[] = [
       "Say what to bring, and say when the answer is nothing.",
       "Say when it ends. People with responsibilities elsewhere will not commit to an open-ended evening.",
       "Name one person a first-timer can look for on arrival.",
-      "Follow up once, briefly, after their first visit. Once — not three times.",
+      "Follow up once, briefly, after their first visit. Once - not three times.",
     ],
   },
   {
@@ -117,7 +117,7 @@ export const resources: Resource[] = [
     readingTime: "4 min read",
     points: [
       "Say it out loud. A community that simply stops posting leaves members checking for months.",
-      "Hand over the shared things — maps, recipes, survey data, specimen shelves — to whoever wants to keep them.",
+      "Hand over the shared things - maps, recipes, survey data, specimen shelves - to whoever wants to keep them.",
       "Run one final gathering. It matters more than it sounds like it will.",
       "Archive rather than delete. Commonry keeps discussions readable after a community closes, so the knowledge stays findable.",
     ],

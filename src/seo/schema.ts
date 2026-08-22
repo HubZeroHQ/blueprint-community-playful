@@ -17,7 +17,7 @@ import { toSchemaDateTime } from "@/utils/datetime";
  *
  * Everything here describes content that genuinely exists on the page it is
  * attached to. Commonry publishes no ratings, no review counts, and no
- * attendance figures it cannot show — see `.hubzero/seo/principles.md`,
+ * attendance figures it cannot show - see `.hubzero/seo/principles.md`,
  * Structured Data Should Reflect Reality.
  */
 
@@ -48,7 +48,7 @@ export function websiteJsonLd(): JsonLdObject {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: site.name,
-    alternateName: `${site.name} — ${site.tagline}`,
+    alternateName: `${site.name} - ${site.tagline}`,
     url: site.url,
     description: site.description,
     inLanguage: "en-US",

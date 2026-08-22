@@ -9,7 +9,7 @@ import { createMetadata } from "@/seo/createMetadata";
 
 /*
  * Without its own metadata this page would inherit the root title and the
- * root canonical — telling a crawler that a 404 is the home page.
+ * root canonical - telling a crawler that a 404 is the home page.
  */
 export const metadata = createMetadata({
   title: "Page not found",

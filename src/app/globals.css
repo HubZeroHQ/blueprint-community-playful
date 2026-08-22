@@ -2,7 +2,7 @@
 @import "../styles/tokens.css";
 /*
  * Commonry's Design Language. It overrides the neutral defaults that
- * `tokens.css` supplies — radius scale, motion timing, focus ring — so it is
+ * `tokens.css` supplies - radius scale, motion timing, focus ring - so it is
  * imported after them.
  */
 @import "../styles/theme.css";

@@ -14,7 +14,7 @@ import { commonryOrganizationJsonLd, websiteJsonLd } from "@/seo/schema";
 /**
  * Commonry's Typography Language.
  *
- * Fraunces carries the display voice — a soft, slightly wonky serif that reads
+ * Fraunces carries the display voice - a soft, slightly wonky serif that reads
  * as characterful and intelligent rather than childish. Nunito handles
  * everything else: rounded terminals, warm weights, and completely
  * unambiguous at small sizes, which matters on a site made of listings.
@@ -44,7 +44,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${fraunces.variable} ${nunito.variable}`}>
+    <html lang={site.locale} className={`${fraunces.variable} ${nunito.variable}`}>
       <head>
         <JsonLd data={[commonryOrganizationJsonLd(), websiteJsonLd()]} />
       </head>

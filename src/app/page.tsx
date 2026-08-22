@@ -28,6 +28,7 @@ import {
 } from "@/content";
 import { createMetadata } from "@/seo/createMetadata";
 import { accentStyle } from "@/utils/accent";
+import { cn } from "@/utils/cn";
 import { formatDate } from "@/utils/datetime";
 
 export const metadata = createMetadata({
@@ -49,7 +50,7 @@ const howItWorks = [
   },
   {
     title: "Read before you commit",
-    body: "Every community publishes what it actually does — the rituals, the cadence, the house rules — so you know what you are walking into before you give up an evening.",
+    body: "Every community publishes what it actually does - the rituals, the cadence, the house rules - so you know what you are walking into before you give up an evening.",
   },
   {
     title: "Show up once",
@@ -91,17 +92,15 @@ export default function HomePage() {
                 {site.contact.address.city}
               </p>
 
-              <h1 className="mt-6 font-display text-5xl leading-[0.98] font-semibold tracking-[-0.03em] text-balance sm:text-6xl lg:text-7xl">
+              <h1 className="mt-6 font-display text-[2.75rem] leading-[0.98] font-semibold tracking-[-0.03em] text-balance sm:text-6xl lg:text-7xl">
                 Find your people,
                 <br />
                 <span className="text-grape">then go and meet them.</span>
               </h1>
 
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-soft md:text-xl">
-                Commonry is where {site.contact.address.city}&rsquo;s interest
-                groups say who they are, when they meet, and what happens when
-                you show up. Thirteen of them, run by their own members, all
-                easier to join than you think.
+                Commonry helps {site.contact.address.city}&rsquo;s interest groups
+                say who they are, when they meet, and what happens when you show up.
               </p>
 
               <div className="mt-9 flex flex-wrap gap-3">
@@ -113,9 +112,6 @@ export default function HomePage() {
                 </ButtonLink>
               </div>
 
-              <p className="mt-6 text-sm text-ink-soft">
-                Free to join. No account needed to look around.
-              </p>
             </div>
 
             <CommonryIllustration
@@ -213,7 +209,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="What’s on"
             title="The next three things happening"
-            description="Every listing states the finish time, the cost, and what to bring — including when the answer is nothing."
+            description="Every listing states the finish time, the cost, and what to bring - including when the answer is nothing."
             action={
               <ButtonLink href="/events" variant="outline">
                 Full calendar
@@ -334,13 +330,16 @@ export default function HomePage() {
           />
 
           <Reveal className="mt-12">
-            <ol className="grid gap-6 md:grid-cols-3">
+            <ol className="grid gap-6 md:grid-cols-2">
               {howItWorks.map((step, index) => (
                 <li
                   key={step.title}
                   data-reveal-child
                   style={{ ["--reveal-index" as string]: index }}
-                  className="rounded-2xl border border-edge bg-paper p-6 sm:p-8"
+                  className={cn(
+                    "rounded-2xl border border-edge bg-paper p-6 sm:p-8",
+                    index === 2 && "md:col-span-2 md:grid md:grid-cols-[auto_1fr] md:items-start md:gap-x-6"
+                  )}
                 >
                   <span
                     aria-hidden="true"
@@ -349,11 +348,11 @@ export default function HomePage() {
                     {index + 1}
                   </span>
 
-                  <h3 className="mt-5 font-display text-xl font-semibold">
+                  <h3 className={cn("mt-5 font-display text-xl font-semibold", index === 2 && "md:mt-1")}>
                     {step.title}
                   </h3>
 
-                  <p className="mt-2.5 leading-relaxed text-ink-soft">
+                  <p className={cn("mt-2.5 leading-relaxed text-ink-soft", index === 2 && "md:col-start-2")}>
                     {step.body}
                   </p>
                 </li>

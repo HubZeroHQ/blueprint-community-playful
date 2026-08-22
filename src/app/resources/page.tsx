@@ -11,7 +11,7 @@ import { accentOrder, accentStyle } from "@/utils/accent";
 export const metadata = createMetadata({
   title: "Organizer resources",
   description:
-    "Practical material for people running a community — surviving a second year, running a critique, making a gathering people can actually attend, and winding one down well.",
+    "Practical material for people running a community - surviving a second year, running a critique, making a gathering people can actually attend, and winding one down well.",
   canonical: "/resources",
   keywords: [
     "community organizer resources",

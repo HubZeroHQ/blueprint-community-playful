@@ -41,7 +41,7 @@ export const getEvent = (slug: string) => eventBySlug.get(slug);
 export const getDiscussion = (slug: string) => discussionBySlug.get(slug);
 
 /**
- * Resolve-or-throw variants for content the data model guarantees exists —
+ * Resolve-or-throw variants for content the data model guarantees exists -
  * a community“s own topic, an event”s own community. A miss is a content bug,
  * not a missing page, and should fail the build rather than render blank.
  */

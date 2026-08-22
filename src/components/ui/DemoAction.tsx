@@ -17,8 +17,8 @@ interface DemoActionProps {
 /**
  * Join, RSVP, and follow controls in this blueprint have nothing to save to.
  *
- * Rather than pretending — a toast claiming a seat was reserved, a counter
- * that resets on refresh — activating one opens a short note explaining what
+ * Rather than pretending - a toast claiming a seat was reserved, a counter
+ * that resets on refresh - activating one opens a short note explaining what
  * it would do in a real deployment. The interaction is demonstrated honestly
  * instead of simulated. See `.hubzero/principles.md`, Honest Demonstration
  * Over Simulated Functionality.

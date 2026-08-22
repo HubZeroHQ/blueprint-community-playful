@@ -9,7 +9,7 @@ interface CardProps extends HTMLAttributes<HTMLDivElement> {
 
 /**
  * The single card surface used across Commonry. One radius, one hairline, one
- * tinted shadow — the Corner, Border, and Shadow languages live here so no
+ * tinted shadow - the Corner, Border, and Shadow languages live here so no
  * page has to restate them.
  */
 export function Card({

@@ -9,7 +9,7 @@ interface CreateMetadataOptions {
   canonical?: string;
   keywords?: string[];
   /**
-   * Pages that should stay out of the index — search result states and other
+   * Pages that should stay out of the index - search result states and other
    * routes with no standalone search intent. A noindex page also drops its
    * canonical, since declaring a canonical for a page you are asking search
    * engines to ignore sends contradictory signals.
@@ -25,7 +25,7 @@ export function createMetadata({
   keywords = [],
   noIndex = false,
 }: CreateMetadataOptions = {}): Metadata {
-  const pageTitle = title
+  const socialTitle = title
     ? `${title} | ${seoDefaults.siteName}`
     : seoDefaults.title;
 
@@ -38,11 +38,10 @@ export function createMetadata({
 
   return {
     /*
-     * Absolute, because `createMetadata` has already composed the site name
-     * into the title. Leaving it as a plain string would let the root
-     * metadata's `%s | Commonry` template append it a second time.
+     * Page titles stay bare so the root template appends Commonry once.
+     * Social titles do not use that template, so they are composed above.
      */
-    title: { absolute: pageTitle },
+    title: title ?? { absolute: seoDefaults.title },
 
     description: pageDescription,
 
@@ -63,7 +62,7 @@ export function createMetadata({
       locale: seoDefaults.locale,
       url,
       siteName: seoDefaults.siteName,
-      title: pageTitle,
+      title: socialTitle,
       description: pageDescription,
       images: [
         {
@@ -74,7 +73,7 @@ export function createMetadata({
 
     twitter: {
       card: seoDefaults.twitterCard,
-      title: pageTitle,
+      title: socialTitle,
       description: pageDescription,
       images: [image],
     },

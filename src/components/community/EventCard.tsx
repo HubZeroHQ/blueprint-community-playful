@@ -37,7 +37,7 @@ export function EventCard({ event, showCommunity = true }: EventCardProps) {
       style={accentStyle(topic.accent)}
       className="flex h-full flex-col gap-4 p-5 sm:flex-row sm:gap-6 sm:p-6"
     >
-      {/* Calendar chip — the one place a date is a shape rather than a sentence. */}
+      {/* Calendar chip - the one place a date is a shape rather than a sentence. */}
       <div
         aria-hidden="true"
         className={cn(

@@ -10,7 +10,7 @@ import { variantFromSeed } from "@/utils/accent";
  * flatten thirteen deliberately different communities into one look. Instead
  * every community, event, and discussion gets a composed illustration built
  * from the same four shapes, tinted by its topic accent and laid out by a
- * variant chosen from its slug — so the same community always looks the same,
+ * variant chosen from its slug - so the same community always looks the same,
  * and no two adjacent cards look alike.
  *
  * Scenes are decorative. The subject is always named in adjacent text, so they
@@ -66,7 +66,7 @@ const compositions = [
 ];
 
 interface SceneProps {
-  /** Stable identifier — the same seed always produces the same composition. */
+  /** Stable identifier - the same seed always produces the same composition. */
   seed: string;
   topicSlug: string;
   className?: string;

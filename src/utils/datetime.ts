@@ -10,8 +10,8 @@
  * same output on the server and on the client's first render, everywhere.
  *
  * Editorial conventions (US English, held across the whole blueprint):
- *   dates  — `Sep 5, 2026`
- *   times  — `9:30 AM`
+ *   dates  - `Sep 5, 2026`
+ *   times  - `9:30 AM`
  */
 
 const MONTHS_SHORT = [
@@ -70,7 +70,7 @@ export function parseDateParts(iso: string): DateParts {
   return { year, month, day, hour, minute };
 }
 
-/** Days since the Unix epoch — a stable ordinal for comparing calendar dates. */
+/** Days since the Unix epoch - a stable ordinal for comparing calendar dates. */
 export function toDayNumber(iso: string): number {
   const { year, month, day } = parseDateParts(iso);
 
@@ -118,12 +118,12 @@ export function formatTime(iso: string): string {
   return `${displayHour}:${String(minute).padStart(2, "0")} ${meridiem}`;
 }
 
-/** `9:30 AM – 12:00 PM` */
+/** `9:30 AM - 12:00 PM` */
 export function formatTimeRange(startIso: string, endIso: string): string {
-  return `${formatTime(startIso)} – ${formatTime(endIso)}`;
+  return `${formatTime(startIso)} - ${formatTime(endIso)}`;
 }
 
-/** `Sep` / `5` — for the calendar chip on event cards. */
+/** `Sep` / `5` - for the calendar chip on event cards. */
 export function formatDateChip(iso: string): { month: string; day: number } {
   const { month, day } = parseDateParts(iso);
 

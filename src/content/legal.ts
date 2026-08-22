@@ -13,7 +13,7 @@ export interface LegalDocument {
   sections: LegalSection[];
 }
 
-/** Community guidelines — the rules organizers and members are held to. */
+/** Community guidelines - the rules organizers and members are held to. */
 export const guidelines: LegalDocument = {
   title: "Community guidelines",
   summary:
@@ -30,7 +30,7 @@ export const guidelines: LegalDocument = {
     {
       heading: "2. Describe before you prescribe",
       paragraphs: [
-        "When responding to someone’s work — a loaf, a photograph, a track, a layout — start with what you actually observed. Suggestions are welcome afterwards and are frequently unnecessary.",
+        "When responding to someone’s work - a loaf, a photograph, a track, a layout - start with what you actually observed. Suggestions are welcome afterwards and are frequently unnecessary.",
         "This began as a house rule in two communities and worked well enough that it now applies platform-wide.",
       ],
     },
@@ -65,7 +65,7 @@ export const guidelines: LegalDocument = {
     {
       heading: "Reporting something",
       paragraphs: [
-        `Report a post to that community’s organizers first — they see it fastest. Anything that crosses between communities, or that you would rather not raise with an organizer, goes to ${site.contact.moderation}.`,
+        `Report a post to that community’s organizers first - they see it fastest. Anything that crosses between communities, or that you would rather not raise with an organizer, goes to ${site.contact.moderation}.`,
         "Reports are read by a person. Reports about serious harm are prioritized over everything else on the platform.",
       ],
     },
@@ -81,7 +81,7 @@ export const privacy: LegalDocument = {
       heading: "What this policy covers",
       paragraphs: [
         `This policy describes how ${site.name} handles personal information for members, organizers, and visitors of ${site.url}.`,
-        "Communities on Commonry may collect additional information for their own gatherings — a dietary requirement for a tasting, an access need for a walk. That information belongs to the community that collected it and is governed by its own organizers.",
+        "Communities on Commonry may collect additional information for their own gatherings - a dietary requirement for a tasting, an access need for a walk. That information belongs to the community that collected it and is governed by its own organizers.",
       ],
     },
     {
@@ -90,10 +90,10 @@ export const privacy: LegalDocument = {
         "Only what a directory needs to function:",
       ],
       list: [
-        "Account details — the name you choose to display, an email address, and your neighborhood if you provide one.",
-        "Membership records — which communities you have joined and which gatherings you have said you are attending.",
-        "Content you post — threads, replies, and event descriptions, which are public by design.",
-        "Basic delivery logs — enough to keep the service running and to investigate abuse.",
+        "Account details - the name you choose to display, an email address, and your neighborhood if you provide one.",
+        "Membership records - which communities you have joined and which gatherings you have said you are attending.",
+        "Content you post - threads, replies, and event descriptions, which are public by design.",
+        "Basic delivery logs - enough to keep the service running and to investigate abuse.",
       ],
     },
     {

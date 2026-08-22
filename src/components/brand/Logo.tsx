@@ -4,7 +4,7 @@ import { site } from "@/config/site";
 /**
  * The Commonry mark: three circles that overlap into a shared middle.
  * Common ground, drawn literally. It is the one piece of brand artwork the
- * whole identity is built from — the favicon, the app icon, and the Open
+ * whole identity is built from - the favicon, the app icon, and the Open
  * Graph image are all this shape at different sizes.
  */
 export function CommonryMark({
@@ -47,7 +47,7 @@ interface LogoProps {
 /**
  * The primary logo lockup: the mark locked to the wordmark. Every surface that
  * shows the brand renders this rather than repeating the two by hand. For
- * compact contexts — favicons, app icons — use `CommonryMark` on its own.
+ * compact contexts - favicons, app icons - use `CommonryMark` on its own.
  */
 export function Logo({
   className,

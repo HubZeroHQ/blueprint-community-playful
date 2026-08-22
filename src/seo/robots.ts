@@ -7,7 +7,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      // The search page has no content of its own to rank for — it only
+      // The search page has no content of its own to rank for - it only
       // filters pages that are already indexed individually.
       disallow: ["/search"],
     },

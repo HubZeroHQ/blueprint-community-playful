@@ -9,9 +9,9 @@ export const discussions: Discussion[] = [
     postedAt: "2026-08-11T22:40:00",
     lastActivityAt: "2026-08-13T18:12:00",
     excerpt:
-      "Three weeks old, fed daily, and it has gone sharp and solvent-smelling since the weather turned. Before I throw it out — is this recoverable?",
+      "Three weeks old, fed daily, and it has gone sharp and solvent-smelling since the weather turned. Before I throw it out - is this recoverable?",
     body: [
-      "It is three weeks old, fed once a day at roughly equal parts flour and water, and living on top of the fridge. Since the warm spell last week it has gone very sharp — the closest description I have is nail polish remover.",
+      "It is three weeks old, fed once a day at roughly equal parts flour and water, and living on top of the fridge. Since the warm spell last week it has gone very sharp - the closest description I have is nail polish remover.",
       "It still doubles, just faster than it used to, and it collapses by the time I get home from a shift. Before I give up on it: is this recoverable, or have I actually killed it?",
     ],
     replies: [
@@ -19,7 +19,7 @@ export const discussions: Discussion[] = [
         handle: "pia-halloran",
         postedAt: "2026-08-12T07:05:00",
         body: [
-          "That smell is acetone and it means the starter is hungry, not dead. Almost nothing kills a starter — it takes real neglect and usually mold.",
+          "That smell is acetone and it means the starter is hungry, not dead. Almost nothing kills a starter - it takes real neglect and usually mold.",
           "Two changes. Move it off the fridge, which is the warmest surface in most kitchens, and feed it twice a day for three days at a lower ratio of old starter to new flour. One part starter to five parts flour and water is a good place to start.",
         ],
       },
@@ -48,7 +48,7 @@ export const discussions: Discussion[] = [
     postedAt: "2026-08-06T09:15:00",
     lastActivityAt: "2026-08-13T11:48:00",
     excerpt:
-      "Real numbers only. The annual rate thread, reopened — this is the most useful thing this community does and it only works if people are specific.",
+      "Real numbers only. The annual rate thread, reopened - this is the most useful thing this community does and it only works if people are specific.",
     body: [
       "This is the fourth year of the rate thread and the rules are the same as always. Real numbers, your trade, and roughly how long you have been working for yourself. No ranges so wide they are useless.",
       "I will start. Illustration, eight years, $680 for a full day of editorial work and $950 for commercial. Two years ago those numbers were $420 and $600, and the only thing that changed was that I read this thread.",
@@ -86,10 +86,10 @@ export const discussions: Discussion[] = [
     postedAt: "2026-08-04T08:00:00",
     lastActivityAt: "2026-08-12T20:05:00",
     excerpt:
-      "Pinning this. Five years of survey data, sorted by aspect, with the failures column included — because that is the half people need.",
+      "Pinning this. Five years of survey data, sorted by aspect, with the failures column included - because that is the half people need.",
     body: [
       "The light survey has enough north-facing entries now to say something useful, so here it is in one place.",
-      "Reliable on a north aspect above the third floor in Marrowfield: ferns of almost any kind, mint that you have accepted will be leggy, chives, parsley, and — surprisingly consistently — chard. Sixty-one members have reported chard surviving a north balcony and only four have lost it.",
+      "Reliable on a north aspect above the third floor in Marrowfield: ferns of almost any kind, mint that you have accepted will be leggy, chives, parsley, and - surprisingly consistently - chard. Sixty-one members have reported chard surviving a north balcony and only four have lost it.",
       "The failures column is longer and more useful. Tomatoes: forty-two attempts, three successes, all three on a corner balcony with west spill. Basil: do not. Lavender: do not. Rosemary: nine people have tried this every year since 2021 and I would like them to stop.",
     ],
     replies: [
@@ -142,7 +142,7 @@ export const discussions: Discussion[] = [
   },
   {
     slug: "nine-staircases-in-what-order",
-    title: "Nine staircases — in what order?",
+    title: "Nine staircases - in what order?",
     communitySlug: "the-long-way-home",
     authorHandle: "oz-brenner",
     postedAt: "2026-08-08T17:25:00",
@@ -173,7 +173,7 @@ export const discussions: Discussion[] = [
   },
   {
     slug: "cone-6-copper-red-recipe-from-the-july-firing",
-    title: "The copper red from the July firing — full recipe",
+    title: "The copper red from the July firing - full recipe",
     communitySlug: "the-kiln-club",
     authorHandle: "maren-okonjo",
     postedAt: "2026-07-13T20:00:00",
@@ -183,7 +183,7 @@ export const discussions: Discussion[] = [
     body: [
       "The copper red on tile 61 was not planned. It came from a base glaze that had been sitting mixed for six weeks and a firing that held about twenty minutes longer than intended at the top.",
       "Two members have since reproduced it, both by replicating the long hold rather than the mixing time. That points fairly clearly at the schedule rather than the glaze aging, which is the opposite of what I assumed.",
-      "Full recipe and both firing schedules are pinned to the tile wall. If you reproduce it, post what your kiln did — three data points would tell us more than three opinions.",
+      "Full recipe and both firing schedules are pinned to the tile wall. If you reproduce it, post what your kiln did - three data points would tell us more than three opinions.",
     ],
     replies: [
       {
@@ -206,7 +206,7 @@ export const discussions: Discussion[] = [
       "Four years of annotations in one paperback, last seen heading toward Underhill. Not a crisis, but I would like it back.",
     body: [
       "Copy seven has eleven people’s handwriting in it going back to 2022, including the marginal argument about the second chapter that ran for three pages.",
-      "It was last logged as handed over near Underhill Community Hall in June. No accusations — books drift, and this is the first one we have properly lost.",
+      "It was last logged as handed over near Underhill Community Hall in June. No accusations - books drift, and this is the first one we have properly lost.",
       "If it turns up in a bag or on a shelf that is not yours, it has a green library sticker on the spine and my name inside the cover.",
     ],
     replies: [

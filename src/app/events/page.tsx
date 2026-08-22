@@ -13,7 +13,7 @@ import { formatDate, parseDateParts } from "@/utils/datetime";
 export const metadata = createMetadata({
   title: "Events",
   description:
-    "Every gathering coming up on Commonry — workshops, walks, swaps, and listening nights across Marrowfield, each with what to bring and when it finishes.",
+    "Every gathering coming up on Commonry - workshops, walks, swaps, and listening nights across Marrowfield, each with what to bring and when it finishes.",
   canonical: "/events",
   keywords: ["community events", "meetups", "workshops", "local events"],
 });
@@ -55,7 +55,7 @@ export default function EventsPage() {
       <PageHeader
         eyebrow="What’s on"
         title="Gatherings across Marrowfield"
-        description={`Everything on the calendar as of ${formatDate(directorySnapshot)}. Every listing states the finish time, the cost, and what to bring — including when the answer is nothing.`}
+        description={`Everything on the calendar as of ${formatDate(directorySnapshot)}. Every listing states the finish time, the cost, and what to bring - including when the answer is nothing.`}
         trail={[
           { label: "Home", href: "/" },
           { label: "Events", href: "/events" },

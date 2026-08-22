@@ -44,12 +44,12 @@ export default function Error({ error, reset }: ErrorProps) {
           </g>
         </svg>
 
-        <h1 className="mt-8 max-w-3xl font-display text-4xl leading-[1.05] font-semibold tracking-[-0.02em] text-balance sm:text-5xl">
+        <h1 role="alert" className="mt-8 max-w-3xl font-display text-4xl leading-[1.05] font-semibold tracking-[-0.02em] text-balance sm:text-5xl">
           Something went wrong on our side
         </h1>
 
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-soft">
-          This page did not finish rendering. Trying again usually resolves it —
+          This page did not finish rendering. Trying again usually resolves it -
           if it does not, the rest of the directory is still fine.
         </p>
 

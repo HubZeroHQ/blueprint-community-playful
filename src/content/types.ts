@@ -2,7 +2,7 @@
  * The Commonry content model.
  *
  * Everything a visitor sees is defined by these structures and read at build
- * time. There is no database and no API behind them — see `README.md` and the
+ * time. There is no database and no API behind them - see `README.md` and the
  * "How this demonstration works" note on the About page.
  */
 
@@ -56,7 +56,7 @@ export interface MemberContributions {
 export interface Member {
   handle: string;
   name: string;
-  /** What they do outside Commonry — the thing that brought them here. */
+  /** What they do outside Commonry - the thing that brought them here. */
   role: string;
   neighborhood: string;
   /** ISO date the member joined Commonry. */

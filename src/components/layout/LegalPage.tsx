@@ -6,8 +6,8 @@ import type { LegalDocument } from "@/content/legal";
 import { formatDateLong } from "@/utils/datetime";
 
 /**
- * Guidelines, privacy, and terms share one reading layout — same measure, same
- * rhythm, same "last updated" treatment — so the three never drift apart.
+ * Guidelines, privacy, and terms share one reading layout - same measure, same
+ * rhythm, same "last updated" treatment - so the three never drift apart.
  */
 export function LegalPage({
   document,

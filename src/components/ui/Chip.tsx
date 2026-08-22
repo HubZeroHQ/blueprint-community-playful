@@ -14,7 +14,7 @@ interface ChipProps {
   className?: string;
 }
 
-/** A static label — topic, format, status. */
+/** A static label - topic, format, status. */
 export function Chip({ children, className }: ChipProps) {
   return (
     <span className={cn(base, "bg-[var(--topic-wash)] text-ink", className)}>

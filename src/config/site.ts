@@ -1,3 +1,5 @@
+const locale = "en-US";
+
 /**
  * Commonry is a fictional company created for this HubZero Blueprint.
  * Every name, address, phone number, and email below is invented.
@@ -10,6 +12,10 @@ export const site = {
 
   url: "https://commonry.community",
 
+  locale,
+  ogLocale: locale.replace("-", "_"),
+  contentUpdated: "2026-08-22",
+
   themeColor: "#6B4BF5",
   backgroundColor: "#FFF7EF",
 
@@ -21,8 +27,6 @@ export const site = {
 
   ogImage: "/og.png",
 
-  locale: "en-US",
-
   founded: 2019,
 
   contact: {
@@ -31,7 +35,7 @@ export const site = {
     press: "press@commonry.community",
     phone: "(555) 018-4420",
     phoneHref: "+15550184420",
-    hours: "Monday to Friday, 9:00 AM – 5:00 PM",
+    hours: "Monday to Friday, 9:00 AM - 5:00 PM",
     address: {
       street: "18 Kettle Row",
       district: "Portwell",

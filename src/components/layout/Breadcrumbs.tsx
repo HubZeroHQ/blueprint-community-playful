@@ -9,8 +9,8 @@ export interface Crumb {
 }
 
 /**
- * Breadcrumbs carry the same trail twice — once for the visitor, once as
- * BreadcrumbList structured data — so the two can never disagree.
+ * Breadcrumbs carry the same trail twice - once for the visitor, once as
+ * BreadcrumbList structured data - so the two can never disagree.
  * The final crumb is the current page and is not a link.
  */
 export function Breadcrumbs({ trail }: { trail: Crumb[] }) {

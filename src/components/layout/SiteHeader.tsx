@@ -2,12 +2,14 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useRef, useState } from "react";
 
 import { Logo } from "@/components/brand/Logo";
 import { ButtonLink } from "@/components/ui/Button";
 import { navigation } from "@/config/navigation";
 import { site } from "@/config/site";
+import { useDismissible } from "@/hooks/useDismissible";
+import { useScrolled } from "@/hooks/useScrolled";
 import { cn } from "@/utils/cn";
 import { isActivePath } from "@/utils/navigation";
 
@@ -21,46 +23,16 @@ import { isActivePath } from "@/utils/navigation";
  */
 export function SiteHeader() {
   const pathname = usePathname();
-  const [raised, setRaised] = useState(false);
+  const raised = useScrolled(8);
   const [menuOpen, setMenuOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
 
   /* Navigating from inside the drawer closes it. Doing this on the link
      itself, rather than in an effect watching the pathname, keeps the drawer
      a plain piece of state instead of something derived from the route. */
   const closeMenu = () => setMenuOpen(false);
 
-  useEffect(() => {
-    const onScroll = () => setRaised(window.scrollY > 8);
-
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
-  // While the drawer is open the page behind it must not scroll.
-  useEffect(() => {
-    if (!menuOpen) return;
-
-    const { overflow } = document.body.style;
-    document.body.style.overflow = "hidden";
-
-    return () => {
-      document.body.style.overflow = overflow;
-    };
-  }, [menuOpen]);
-
-  useEffect(() => {
-    if (!menuOpen) return;
-
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setMenuOpen(false);
-    };
-
-    window.addEventListener("keydown", onKeyDown);
-
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [menuOpen]);
+  useDismissible({ open: menuOpen, onDismiss: closeMenu, restoreFocusTo: menuButtonRef });
 
   return (
     <header className="fixed inset-x-0 top-0 z-[var(--z-fixed)] px-3 pt-3 sm:px-5 sm:pt-4">
@@ -77,7 +49,7 @@ export function SiteHeader() {
       >
         <Link
           href="/"
-          aria-label={`${site.name} — home`}
+          aria-label={`${site.name} - home`}
           className="group shrink-0 rounded-pill px-1 py-1"
         >
           <Logo
@@ -127,6 +99,7 @@ export function SiteHeader() {
           </ButtonLink>
 
           <button
+            ref={menuButtonRef}
             type="button"
             aria-expanded={menuOpen}
             aria-controls="site-menu"

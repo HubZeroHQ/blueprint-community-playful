@@ -10,7 +10,7 @@ import { createMetadata } from "@/seo/createMetadata";
 export const metadata = createMetadata({
   title: "Members",
   description:
-    "The organizers and regulars who keep Commonry’s communities running — who they are, what they do, and which groups they hold together.",
+    "The organizers and regulars who keep Commonry’s communities running - who they are, what they do, and which groups they hold together.",
   canonical: "/members",
   keywords: ["community organizers", "members", "member directory"],
 });

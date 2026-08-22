@@ -26,7 +26,7 @@ export interface SearchRecord {
 const KINDS = ["Community", "Event", "Discussion", "Member"] as const;
 
 /**
- * Search runs over the records already sent with this page — the entire
+ * Search runs over the records already sent with this page - the entire
  * Commonry directory is small enough to ship. There is no index, no request,
  * and no server behind the box, and the page says so rather than implying a
  * query went somewhere.

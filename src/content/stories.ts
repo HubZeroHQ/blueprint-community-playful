@@ -10,7 +10,7 @@ export const stories: Story[] = [
     memberHandle: "tess-halloway",
     communitySlug: "sourdough-sunday",
     body: [
-      "Tess worked nights for six years before she joined anything. The obstacle was never interest — it was that almost every group she looked at announced things days in advance, at times that assumed a standard week.",
+      "Tess worked nights for six years before she joined anything. The obstacle was never interest - it was that almost every group she looked at announced things days in advance, at times that assumed a standard week.",
       "Sourdough Sunday published its schedule a month ahead, which was the only reason she came to a swap. She now co-organizes two communities and both publish a month ahead, which is not a coincidence.",
     ],
   },

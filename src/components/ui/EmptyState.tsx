@@ -12,7 +12,7 @@ interface EmptyStateProps {
 
 /**
  * The one empty state used everywhere a filter, search, or listing can
- * legitimately return nothing. It always offers a way out — an empty result
+ * legitimately return nothing. It always offers a way out - an empty result
  * with no next step is a dead end, not a state.
  */
 export function EmptyState({

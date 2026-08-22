@@ -7,16 +7,17 @@ import {
   members,
   topics,
 } from "@/content";
+import { site } from "@/config/site";
 
 import { seoDefaults } from "./defaults";
 
 /**
- * Every indexable route, built from the same content the pages render — so a
+ * Every indexable route, built from the same content the pages render - so a
  * community added to the directory appears in the sitemap without anyone
  * remembering to add it. `/search` is deliberately absent: it is noindex.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
+  const lastModified = new Date(site.contentUpdated);
   const url = (path: string) => `${seoDefaults.url}${path}`;
 
   const staticRoutes: MetadataRoute.Sitemap = [

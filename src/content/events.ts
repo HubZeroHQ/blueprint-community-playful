@@ -27,7 +27,7 @@ export const events: CommunityEvent[] = [
     ],
     bringList: [
       "Shoes you would happily walk three miles in",
-      "Water — there is one fountain on the route, at the halfway point",
+      "Water - there is one fountain on the route, at the halfway point",
       "A transit card for the return trip, if you would rather not walk back",
     ],
   },
@@ -53,7 +53,7 @@ export const events: CommunityEvent[] = [
     ],
     bringList: [
       "Whatever you normally move in",
-      "A light layer — the waterfront is colder than the forecast suggests",
+      "A light layer - the waterfront is colder than the forecast suggests",
       "Nothing else",
     ],
   },
@@ -79,7 +79,7 @@ export const events: CommunityEvent[] = [
     ],
     bringList: [
       "Your camera, whatever it is",
-      "A tripod if you own one — useful after sunset, not required",
+      "A tripod if you own one - useful after sunset, not required",
       "Something warm for the last half hour",
     ],
   },
@@ -99,13 +99,13 @@ export const events: CommunityEvent[] = [
     summary:
       "Four hours of genuine silence, then one hour where everyone talks at once. Bring your own work and your own lunch.",
     details: [
-      "Silence starts at 10:00 AM sharp and holds until 2:00 PM. That means no calls, no meetings, and no conversation — the point is a room full of people concentrating.",
+      "Silence starts at 10:00 AM sharp and holds until 2:00 PM. That means no calls, no meetings, and no conversation - the point is a room full of people concentrating.",
       "At 2:00 PM the room switches. The talking hour is where the rate conversations, the referrals, and most of the actual value happen.",
       "There are eighteen seats, six power outlets, and a kettle. Manage your expectations about the outlets.",
     ],
     bringList: [
       "Your own work and a charged laptop",
-      "Lunch — the silence covers the lunch hour",
+      "Lunch - the silence covers the lunch hour",
       "Headphones, if silence alone is not enough",
     ],
   },
@@ -125,7 +125,7 @@ export const events: CommunityEvent[] = [
     summary:
       "Three hours on the river path. Gloves and bags provided. Finishes at noon, as every shift does.",
     details: [
-      "The bend collects everything the river carries through Northgate, and it needs clearing roughly every six weeks. We work the path and the accessible bank only — nobody goes into the water.",
+      "The bend collects everything the river carries through Northgate, and it needs clearing roughly every six weeks. We work the path and the accessible bank only - nobody goes into the water.",
       "Gloves, grabbers, and bags are provided by the Northgate tool library. Bring nothing but suitable shoes.",
       "The count gets posted to the community that afternoon. Last time at this site: 63 bags and one bicycle.",
     ],
@@ -157,7 +157,7 @@ export const events: CommunityEvent[] = [
     ],
     bringList: [
       "An empty jar with a lid, if you want to take starter home",
-      "A loaf to swap, if you baked one — genuinely optional",
+      "A loaf to swap, if you baked one - genuinely optional",
       "A photo of your last bake, for the diagnosing",
     ],
   },
@@ -203,7 +203,7 @@ export const events: CommunityEvent[] = [
     summary:
       "Unfinished work only. Every piece gets exactly three responses, and the night has never once overrun.",
     details: [
-      "Bring something you are stuck on. Menus, wayfinding, a book cover, a wedding invitation — the group has usefully critiqued all four in the last year.",
+      "Bring something you are stuck on. Menus, wayfinding, a book cover, a wedding invitation - the group has usefully critiqued all four in the last year.",
       "Finished work will be admired and then politely sent home. The rule exists because praise is not what anyone needs on a Thursday evening.",
       "The specimen shelf is open before and after. Four hundred pieces of printed ephemera collected around Marrowfield, borrowable for a month at a time.",
     ],
@@ -235,7 +235,7 @@ export const events: CommunityEvent[] = [
     ],
     bringList: [
       "An apron or clothes you do not care about",
-      "A notebook — the recipes are worth writing down yourself",
+      "A notebook - the recipes are worth writing down yourself",
       "$8 in cash for the materials fund, if you can",
     ],
   },
@@ -247,7 +247,7 @@ export const events: CommunityEvent[] = [
     start: "2026-10-15T19:30:00",
     end: "2026-10-15T21:00:00",
     format: "online",
-    venue: "Online — video call, link shared with the community",
+    venue: "Online - video call, link shared with the community",
     capacity: 90,
     going: 71,
     cost: "Free",
@@ -282,10 +282,10 @@ export const events: CommunityEvent[] = [
     details: [
       "Taught by a member who learned this eighteen months ago and still remembers exactly which part of the stitch is confusing. That is the entire booking policy.",
       "Materials are provided: paper, thread, needle, awl, and a cover stock you will choose on the night.",
-      "Twenty places, and this session is currently full. Places open up regularly — the community posts them when they do.",
+      "Twenty places, and this session is currently full. Places open up regularly - the community posts them when they do.",
     ],
     bringList: [
-      "Nothing at all — everything is provided",
+      "Nothing at all - everything is provided",
       "A bone folder, if you happen to own one",
       "Patience for the first three holes",
     ],
@@ -364,7 +364,7 @@ export const events: CommunityEvent[] = [
     bringList: [
       "Your camera",
       "A layer for the harbor mouth",
-      "No tripod — the jetty is too narrow",
+      "No tripod - the jetty is too narrow",
     ],
   },
   {
@@ -414,7 +414,7 @@ export const events: CommunityEvent[] = [
     bringList: [
       "An apron",
       "Work ready for a glaze firing",
-      "A full day — this one genuinely takes eight hours",
+      "A full day - this one genuinely takes eight hours",
     ],
   },
   {

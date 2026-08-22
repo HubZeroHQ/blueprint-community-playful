@@ -8,9 +8,9 @@ import { cn } from "@/utils/cn";
  * Commonry's Interaction Language, expressed once.
  *
  * Every interactive control lifts a little on hover and presses back down on
- * active, on a spring curve. The movement is small and quick — the Playful
+ * active, on a spring curve. The movement is small and quick - the Playful
  * language earns warmth through frequent small responses rather than long
- * animations — and it is a transform, so it costs nothing to run.
+ * animations - and it is a transform, so it costs nothing to run.
  */
 const button = cva(
   [

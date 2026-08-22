@@ -27,7 +27,7 @@ interface CommunitiesPageProps {
 
 /**
  * Filtering is a server-rendered link, not client state. Each topic view is a
- * real URL with its own metadata and its own place in the sitemap — which is
+ * real URL with its own metadata and its own place in the sitemap - which is
  * both better for a visitor sharing a link and better for discovery.
  */
 export async function generateMetadata({
@@ -162,7 +162,7 @@ export default async function CommunitiesPage({
             <>
               {/* The card titles are h3s, so the results region carries the h2
                   that keeps the outline unbroken. It is announced rather than
-                  drawn — the page title above it already says this visually. */}
+                  drawn - the page title above it already says this visually. */}
               <h2 className="sr-only">
                 {activeTopic
                   ? `${activeTopic.name} communities`

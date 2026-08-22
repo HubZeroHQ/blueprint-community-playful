@@ -19,7 +19,7 @@ import { accentFromSeed } from "@/utils/accent";
 import { formatDate } from "@/utils/datetime";
 
 /**
- * A search page has no standalone content of its own to rank for — the
+ * A search page has no standalone content of its own to rank for - the
  * directory pages it searches over do. It is linked from the header for
  * visitors and kept out of the index.
  */

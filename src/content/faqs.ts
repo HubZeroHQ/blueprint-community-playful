@@ -4,12 +4,12 @@ export const faqs: Faq[] = [
   {
     question: "What is Commonry, exactly?",
     answer:
-      "Commonry is a directory and organizing tool for local interest communities. Groups publish who they are, when they meet, and what happens when you show up; members find groups worth their evenings. Commonry does not run the communities — the organizers do.",
+      "Commonry is a directory and organizing tool for local interest communities. Groups publish who they are, when they meet, and what happens when you show up; members find groups worth their evenings. Commonry does not run the communities - the organizers do.",
   },
   {
     question: "Does it cost anything to join a community?",
     answer:
-      "Commonry itself is free for members and for organizers. Individual gatherings sometimes ask for a small materials contribution — a glaze night runs $8, a build kit $26 — and those go directly to the community, never to Commonry.",
+      "Commonry itself is free for members and for organizers. Individual gatherings sometimes ask for a small materials contribution - a glaze night runs $8, a build kit $26 - and those go directly to the community, never to Commonry.",
   },
   {
     question: "I have never been to anything like this. Is that a problem?",
@@ -29,7 +29,7 @@ export const faqs: Faq[] = [
   {
     question: "Are communities only in Marrowfield?",
     answer:
-      "Every community currently on Commonry meets in Marrowfield or its districts. Some run online sessions alongside in-person ones, which are open to members anywhere — the Margin Notes reading nights are the most active of those.",
+      "Every community currently on Commonry meets in Marrowfield or its districts. Some run online sessions alongside in-person ones, which are open to members anywhere - the Margin Notes reading nights are the most active of those.",
   },
   {
     question: "What happens if I join and then cannot attend anything?",

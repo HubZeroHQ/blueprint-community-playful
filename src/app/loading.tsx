@@ -9,6 +9,8 @@ export default function Loading() {
   return (
     <main
       id="main-content"
+      role="status"
+      aria-live="polite"
       className="flex min-h-screen items-center justify-center pt-[var(--header-height)]"
     >
       <Container className="flex flex-col items-center text-center">
@@ -26,9 +28,9 @@ export default function Loading() {
           ))}
         </div>
 
-        <p role="status" className="mt-6 font-display text-lg font-semibold">
+        <h1 className="mt-6 font-display text-lg font-semibold">
           Gathering everyone…
-        </p>
+        </h1>
 
         <p className="mt-1 text-sm text-ink-soft">
           One moment while the directory loads.

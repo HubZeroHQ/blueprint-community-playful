@@ -5,7 +5,7 @@ import type { Accent } from "@/content/types";
 /**
  * Commonry never branches on a topic's name to pick a color. A component sets
  * the four topic variables once from the accent, and everything nested inside
- * — chips, rules, glyph tints, illustration — reads those variables. Adding a
+ * - chips, rules, glyph tints, illustration - reads those variables. Adding a
  * topic therefore never means touching a component.
  *
  *   --topic       the accent at full strength, for fills and borders
@@ -31,7 +31,7 @@ export const accentOrder: Accent[] = [
 ];
 
 /**
- * A stable accent for content that has no topic of its own — member avatars,
+ * A stable accent for content that has no topic of its own - member avatars,
  * decorative panels. Derived from the item's own identifier so it never
  * changes between renders or between the server and the browser.
  */

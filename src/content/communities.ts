@@ -49,14 +49,14 @@ export const communities: Community[] = [
     summary:
       "Photography walks around Marrowfield timed to the hour before sunset, followed by an unhurried edit session and honest feedback.",
     story: [
-      "Golden Hour Society is not a camera club. Nobody here will ask what body you shoot, and roughly a third of the group works entirely on a phone. What the group cares about is showing up when the light is worth it — which sometimes means 5:40 AM in February.",
+      "Golden Hour Society is not a camera club. Nobody here will ask what body you shoot, and roughly a third of the group works entirely on a phone. What the group cares about is showing up when the light is worth it - which sometimes means 5:40 AM in February.",
       "Walks are announced with a meeting point, a rough route, and a finishing time. Members drift, shoot, and regroup. Afterwards, whoever has the energy heads to a table somewhere and edits together, which is where most of the actual learning happens.",
       "Twice a year the group prints. Real paper, real wall, one photograph each, no captions until the end of the night.",
     ],
     topicSlug: "photography",
     relatedTopicSlugs: ["outdoors", "design"],
     neighborhood: "Calder Bay",
-    meetingPlace: "Varies — announced with each walk",
+    meetingPlace: "Varies - announced with each walk",
     cadence: "Two walks a month, plus a print night each season",
     memberCount: 2847,
     foundedYear: 2019,
@@ -88,7 +88,7 @@ export const communities: Community[] = [
     story: [
       "Sourdough Sunday began as a thread about a starter that would not rise. Two hundred replies later, someone suggested meeting in a park and handing out jars. That is still the shape of the group: a lot of conversation, punctuated by people physically giving each other bread.",
       "The group is deliberately unfussy. Members post schedules that fit around night shifts, ovens that run hot, and flour that was on sale. Precision is welcome but never required.",
-      "Newer members tend to arrive with one specific problem — a flat loaf, a sour smell, a starter that died on holiday. There is almost always someone who has had the same problem twice.",
+      "Newer members tend to arrive with one specific problem - a flat loaf, a sour smell, a starter that died on holiday. There is almost always someone who has had the same problem twice.",
     ],
     topicSlug: "food",
     relatedTopicSlugs: ["learning", "making"],
@@ -123,14 +123,14 @@ export const communities: Community[] = [
     summary:
       "A walking group mapping the staircases, cut-throughs, and overlooked corners of Marrowfield, one deliberately inefficient route at a time.",
     story: [
-      "The Long Way Home has a single premise: you were going to travel across the city anyway, so take the route that teaches you something. Walks are built around a feature — a set of public stairs, a stretch of old tram line, a street that changes name four times.",
+      "The Long Way Home has a single premise: you were going to travel across the city anyway, so take the route that teaches you something. Walks are built around a feature - a set of public stairs, a stretch of old tram line, a street that changes name four times.",
       "The group keeps a shared map of every route it has walked, annotated with the things that are only obvious on foot: which underpass floods, where the good benches are, which shortcut is a lie.",
       "Pace is conversational by design. The group has members in their twenties and members in their seventies, and the route is always chosen so that everyone finishes together.",
     ],
     topicSlug: "outdoors",
     relatedTopicSlugs: ["photography", "learning"],
     neighborhood: "All districts",
-    meetingPlace: "Transit stops — always somewhere you can leave from easily",
+    meetingPlace: "Transit stops - always somewhere you can leave from easily",
     cadence: "Every second Saturday morning",
     memberCount: 1660,
     foundedYear: 2021,
@@ -158,7 +158,7 @@ export const communities: Community[] = [
     name: "Tiny Machines",
     tagline: "Small strange devices that mostly work.",
     summary:
-      "Hobby electronics for people building things nobody asked for — plant sensors, pocket synths, a doorbell that plays a cello note.",
+      "Hobby electronics for people building things nobody asked for - plant sensors, pocket synths, a doorbell that plays a cello note.",
     story: [
       "Tiny Machines exists for the project that has no business case. Members build weather stations for a single balcony, keyboards with four keys, and a clock that is only accurate at night.",
       "The group runs a monthly solder clinic where anyone can bring a board that is not behaving. Roughly half of all clinic problems turn out to be power. The other half turn out to be a cold joint that three people can see and the owner cannot.",
@@ -199,7 +199,7 @@ export const communities: Community[] = [
     story: [
       "Margin Notes reads one book together every six weeks, but the thing that makes it unusual is the copies. Members annotate a physical book and pass it on. By the end of a cycle, a single paperback might carry the handwriting of eleven people disagreeing with each other across four years.",
       "Online, the group runs a parallel thread for anyone who cannot get hold of the marked copies, or who prefers to argue in text.",
-      "The group reads widely and unglamorously — contemporary fiction, translated essays, one deeply unpopular poetry cycle that half the group still defends.",
+      "The group reads widely and unglamorously - contemporary fiction, translated essays, one deeply unpopular poetry cycle that half the group still defends.",
     ],
     topicSlug: "books",
     relatedTopicSlugs: ["learning", "design"],
@@ -232,7 +232,7 @@ export const communities: Community[] = [
     name: "Basement Tape Club",
     tagline: "Finish the song. Play it to eleven people. Start another.",
     summary:
-      "Home recordists who finish things — a monthly listening night for rough mixes, first takes, and songs that will never leave the room.",
+      "Home recordists who finish things - a monthly listening night for rough mixes, first takes, and songs that will never leave the room.",
     story: [
       "Basement Tape Club is for people who record at home and never let anyone hear it. The group’s whole purpose is a deadline with a face attached: every month, you play one thing, finished or not.",
       "Feedback follows one format. The room says what it heard before it says what it would change, which turns out to be the difference between a useful note and a discouraging one.",
@@ -269,10 +269,10 @@ export const communities: Community[] = [
     name: "Balcony Botanists",
     tagline: "Growing things in whatever light the landlord allows.",
     summary:
-      "The largest group on Commonry — small-space growers trading cuttings, shade tolerances, and hard-won advice about north-facing windows.",
+      "The largest group on Commonry - small-space growers trading cuttings, shade tolerances, and hard-won advice about north-facing windows.",
     story: [
       "Balcony Botanists is built for renters. Nobody here has a greenhouse. The constraints are the point: two square meters, four hours of afternoon sun, and a landlord who will not permit drilling.",
-      "The group’s most valuable asset is its light survey — a member-built record of what actually grows on which aspect in Marrowfield, gathered over five years of people reporting what died.",
+      "The group’s most valuable asset is its light survey - a member-built record of what actually grows on which aspect in Marrowfield, gathered over five years of people reporting what died.",
       "Cutting swaps happen constantly and informally. Larger seasonal sessions cover the things people find hardest: overwintering, repotting, and knowing when a plant is finished.",
     ],
     topicSlug: "gardening",
@@ -343,7 +343,7 @@ export const communities: Community[] = [
     name: "Slow Mile Collective",
     tagline: "No pace talk. Nobody finishes alone.",
     summary:
-      "A running group with one house rule — nobody discusses pace — built for people returning to movement rather than chasing a personal best.",
+      "A running group with one house rule - nobody discusses pace - built for people returning to movement rather than chasing a personal best.",
     story: [
       "Slow Mile Collective was founded by two people recovering from injuries who could not find a running group that did not measure them. The house rule follows from that: no pace talk, before, during, or after.",
       "Runs are looped so that faster and slower members share the same road repeatedly, and every session finishes as a group. A significant number of members walk part of it, which is unremarkable here.",
@@ -382,14 +382,14 @@ export const communities: Community[] = [
     summary:
       "Freelancers and solo studios sharing quiet coworking days, rate conversations, and the parts of self-employment nobody warns you about.",
     story: [
-      "Desk of One is for people who work alone and would like that to be a choice rather than a condition. The group runs silent coworking days — genuinely silent, with a talking hour at the end — in borrowed rooms across Portwell.",
+      "Desk of One is for people who work alone and would like that to be a choice rather than a condition. The group runs silent coworking days - genuinely silent, with a talking hour at the end - in borrowed rooms across Portwell.",
       "Its most used thread is not about clients or tools. It is about money: what people charge, what they turned down, and what a late invoice did to their month. The group’s culture of specificity there is unusual and deliberate.",
       "Members include illustrators, a bookkeeper, two translators, and a stonemason. The overlap is the working pattern, not the trade.",
     ],
     topicSlug: "independent",
     relatedTopicSlugs: ["design", "learning"],
     neighborhood: "Portwell",
-    meetingPlace: "Rotating — usually the upstairs room at 18 Kettle Row",
+    meetingPlace: "Rotating - usually the upstairs room at 18 Kettle Row",
     cadence: "Two coworking days a month",
     memberCount: 3406,
     foundedYear: 2020,
@@ -417,11 +417,11 @@ export const communities: Community[] = [
     name: "Saturday Shift",
     tagline: "Three hours, once a month, close to home.",
     summary:
-      "A volunteering group organized around a deliberately small commitment — one short shift a month with a local project that needs hands.",
+      "A volunteering group organized around a deliberately small commitment - one short shift a month with a local project that needs hands.",
     story: [
       "Saturday Shift exists because most volunteering asks for more than people can reliably give, and then loses them entirely. The group asks for three hours a month and treats that as complete.",
       "Shifts rotate between a riverbank cleanup, a repair session at the Northgate tool library, and a food redistribution run. Members sign up for whichever they can make, and skipping a month is normal.",
-      "The group publishes what each shift achieved afterwards — bags collected, items repaired, meals moved — because seeing the number is what brings people back.",
+      "The group publishes what each shift achieved afterwards - bags collected, items repaired, meals moved - because seeing the number is what brings people back.",
     ],
     topicSlug: "volunteering",
     relatedTopicSlugs: ["outdoors", "making"],

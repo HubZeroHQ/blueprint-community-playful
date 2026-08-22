@@ -28,7 +28,7 @@ interface Match {
  *
  * Pick up to three things you are actually interested in and the directory
  * narrows to the groups that touch them, ranked by how many they share. It is
- * the community architecture's central question — *where do I belong here?* —
+ * the community architecture's central question - *where do I belong here?* -
  * answered in one screen instead of a filter page.
  *
  * It runs entirely on the content already sent with the page. Nothing is
@@ -85,7 +85,7 @@ export function CommonGround({ topics, communities }: CommonGroundProps) {
           <p className="mt-2 text-ink-soft">
             {atLimit
               ? "That is three. Choosing another will replace the one you picked first."
-              : `Choose ${MAX_INTERESTS - selected.length} more, or fewer — the directory narrows as you go.`}
+              : `Choose ${MAX_INTERESTS - selected.length} more, or fewer - the directory narrows as you go.`}
           </p>
 
           <ul className="mt-6 flex flex-wrap gap-2.5">
@@ -155,7 +155,7 @@ export function CommonGround({ topics, communities }: CommonGroundProps) {
             </p>
             <p className="mt-3 leading-relaxed text-ink-soft">
               Choose an interest and the groups that actually meet about it will
-              appear — with where they gather and how often, so you can tell
+              appear - with where they gather and how often, so you can tell
               whether it fits your week before you commit an evening.
             </p>
           </div>
@@ -222,7 +222,7 @@ export function CommonGround({ topics, communities }: CommonGroundProps) {
             </ul>
 
             <p className="mt-5 text-sm text-ink-soft">
-              Matching runs against the communities listed on this page — a
+              Matching runs against the communities listed on this page - a
               fixed directory snapshot, with no account and nothing saved.
             </p>
           </>

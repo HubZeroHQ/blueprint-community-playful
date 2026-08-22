@@ -4,7 +4,7 @@ import { cn } from "@/utils/cn";
 
 /**
  * Vertical rhythm is a named choice rather than something pages override with
- * a `pt-0` in `className` — a responsive utility like `md:py-24` outranks an
+ * a `pt-0` in `className` - a responsive utility like `md:py-24` outranks an
  * unprefixed override, so that pattern silently does nothing at desktop width.
  */
 const sectionSpacing = {

@@ -9,7 +9,7 @@ import { createMetadata } from "@/seo/createMetadata";
 export const metadata = createMetadata({
   title: "Contact",
   description:
-    "How to reach Commonry — general questions, moderation reports, and press. Every route goes to a person, and moderation reports are prioritized.",
+    "How to reach Commonry - general questions, moderation reports, and press. Every route goes to a person, and moderation reports are prioritized.",
   canonical: "/contact",
   keywords: ["contact Commonry", "moderation report", "support"],
 });
@@ -119,7 +119,7 @@ export default function ContactPage() {
               This site is a HubZero Blueprint demonstration with no backend, so
               a form would have nowhere to send what you typed. Rather than
               collect a message and quietly drop it, the addresses above open
-              your own email client — which is also the version that works
+              your own email client - which is also the version that works
               without an account.
             </p>
 

@@ -25,7 +25,7 @@ import { formatDate } from "@/utils/datetime";
 export const metadata = createMetadata({
   title: "About",
   description:
-    "Commonry is a directory and organizing tool for local interest communities. It does not run the groups — the organizers do. Here is how it works and who it is for.",
+    "Commonry is a directory and organizing tool for local interest communities. It does not run the groups - the organizers do. Here is how it works and who it is for.",
   canonical: "/about",
   keywords: ["about Commonry", "how it works", "community platform"],
 });

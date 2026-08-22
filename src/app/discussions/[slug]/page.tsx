@@ -32,7 +32,7 @@ interface DiscussionPageProps {
 /*
  * The directory is a fixed snapshot, so every valid address is known at build
  * time. Closing dynamic params means an unknown slug is answered with a real
- * 404 status by the server, rather than being rendered on demand and cached —
+ * 404 status by the server, rather than being rendered on demand and cached -
  * which serves the not-found page under a misleading 200.
  */
 export const dynamicParams = false;
@@ -182,7 +182,7 @@ export default async function DiscussionPage({ params }: DiscussionPageProps) {
                   className="mt-4"
                   variant="outline"
                   label="Write a reply"
-                  explanation="In a deployment with accounts, this would open a reply editor and post to the thread once you were signed in. This blueprint has no accounts, no editor, and nowhere to store a reply — so nothing here is editable."
+                  explanation="In a deployment with accounts, this would open a reply editor and post to the thread once you were signed in. This blueprint has no accounts, no editor, and nowhere to store a reply - so nothing here is editable."
                 />
               </div>
             </section>

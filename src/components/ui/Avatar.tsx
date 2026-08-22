@@ -26,7 +26,7 @@ function initials(name: string): string {
 
 interface AvatarProps {
   name: string;
-  /** Stable seed for the color and pattern — the member's handle. */
+  /** Stable seed for the color and pattern - the member's handle. */
   seed: string;
   size?: keyof typeof sizes;
   className?: string;

@@ -13,7 +13,7 @@ import { formatDate } from "@/utils/datetime";
 export const metadata = createMetadata({
   title: "Discussions",
   description:
-    "Threads from every community on Commonry — starter troubles, rate conversations, route planning, and what actually grows on a north-facing balcony.",
+    "Threads from every community on Commonry - starter troubles, rate conversations, route planning, and what actually grows on a north-facing balcony.",
   canonical: "/discussions",
   keywords: ["community discussions", "forum", "threads", "advice"],
 });

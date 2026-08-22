@@ -67,7 +67,7 @@ export function SiteFooter() {
 
         <div className="mt-14 flex flex-col gap-4 border-t border-edge-strong pt-8 text-sm text-ink-soft md:flex-row md:items-center md:justify-between">
           <p>
-            © {site.founded}–2026 {site.name}. Directory snapshot of{" "}
+            © {site.founded}-2026 {site.name}. Directory snapshot of{" "}
             {formatDate(directorySnapshot)}.
           </p>
 
